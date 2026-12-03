@@ -137,3 +137,4 @@
 /runs/dsr1/dw_valley_preference_dec03/curves.png -text
 /README.md -text
 /.gitattributes -text
+/scripts/dsr1/c1_dw_match_v2.py -text

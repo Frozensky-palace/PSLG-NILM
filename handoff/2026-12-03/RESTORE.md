@@ -29,3 +29,5 @@ python scripts/dsr1/dw_valley_preference_dec03.py
 ~~~
 
 对照复算后逐次表的 activity 与 old/new 供体、Wh、平台起止误差和低谷秒数。归档的原冻结报告 SHA 与 CSV 数值是两种不同的身份，平台、逐行文本编码与换行符都会影响文件 SHA。
+
+完整回放统一入口为 [replay.py](replay.py)。执行 `python handoff/2026-12-03/replay.py --help` 查看参数，直接运行会先列出缺少的私有输入及恢复说明。补齐并校验后，在上述隔离运行根用 `python handoff/2026-12-03/replay.py --run` 顺次调用三项回放入口。此次远端验收覆盖缺资产提示、源码导入和公开的逐启动复算。
