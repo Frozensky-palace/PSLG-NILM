@@ -1,3 +1,5 @@
+**研究交接（2026-12-03）** · [项目说明、实测图与逐启动复算](docs/dataset_simulation/PROJECT_HANDOFF_2026-12-03.md)
+
 # PSLG-NILM-ADVANCED
 
 > 新手入口：**[docs/TUTORIAL.md](docs/TUTORIAL.md)** —— 从部署到出图的完整教程

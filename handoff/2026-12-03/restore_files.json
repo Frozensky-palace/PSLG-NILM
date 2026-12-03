@@ -1,0 +1,66 @@
+{
+  "config/dataset_simulation/p0_time_partitions_2026-10-30.json": {
+    "bytes": 10560,
+    "sha256": "35b255b98e4839d0f944d2fcdcc43290c9c97e5a69c392c6f471abde718070c6"
+  },
+  "config/dataset_simulation/p0_time_partitions_round2_2026-10-30.json": {
+    "bytes": 11161,
+    "sha256": "62149ae0d8f48e539e723c7529d52106a59ea077839f65070a5edcb4cc81511f"
+  },
+  "datasets/refit.h5": {
+    "bytes": 7320292291,
+    "sha256": "abf09db1b55b405d0aef8a979a130fa42610f94bc91c3792b7e7530d3d620ca8"
+  },
+  "docs/dataset_simulation/kitchen_timing_dw_dec03.md": {
+    "bytes": 3129,
+    "sha256": "9dbdd33649f580a4101fcc7dbe382e82193d528020fa1c14f8cf0583df927cc5"
+  },
+  "runs/dsr1/dw_nilm_screened_homes_20261130/windows.json": {
+    "bytes": 1471,
+    "sha256": "7302af29fd02d2a9477dcb339d4fe9d71d49f21fedf3d3fa611138a5fa402c82"
+  },
+  "runs/dsr1/kitchen_joint_scene_dec03/calendar.json": {
+    "bytes": 373666,
+    "sha256": "3faa5926e7a06611b39f6c65301086c10149e2db04ab043d2ea8b1a94a2234db"
+  },
+  "runs/dsr1/kitchen_joint_scene_dec03/lock.json": {
+    "bytes": 1347,
+    "sha256": "1df64157167ec0fab18ba8e0d9ec1e11bdb75d718b6ad0a9d5889fdb705660f3"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dishwasher_candidates.npz": {
+    "bytes": 5188171,
+    "sha256": "3010090fd5d9b5b008bce1e5716474ad7940e34161732f0c2206a19e5b8281e0"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dishwasher_choices.json": {
+    "bytes": 218640,
+    "sha256": "ea8344c9e723496fca961425f0fce646bdcd2d645dfd38b7caf4570281706edd"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dishwasher_groups.csv": {
+    "bytes": 44880,
+    "sha256": "02614d89540cb69bc81dd1c24de380ebb1773bb5bf3f239f0024c79161b55fa9"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dishwasher_lock.json": {
+    "bytes": 1818,
+    "sha256": "b589ccd1bd218cb972a6bbe1c79d42582416a71e87432c3d4edcc32156fc5569"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dishwasher_measured.npz": {
+    "bytes": 1420019,
+    "sha256": "ea73e68825c887130990384fcf81cfd094e096804270a9df79969c01c0078e56"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dw_early_days.csv": {
+    "bytes": 15277,
+    "sha256": "f2ff4fa5df1eb8dda3d5e8d206c33c7b20190d63a6b01cab14eaa33551e73986"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/dw_late_days.csv": {
+    "bytes": 10088,
+    "sha256": "ffd2423d653e5586e9daa0ce0e503809e60e9dc69937958cbf598cdd407a8514"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/early_timing.csv.gz": {
+    "bytes": 31977,
+    "sha256": "f8a96e1c6885d832dcd57ec74a67beca35c7885f6f008f1e6afd2e8b884288dd"
+  },
+  "runs/dsr1/kitchen_timing_dw_dec03/timing_lock.json": {
+    "bytes": 525,
+    "sha256": "de9aa70be18553d52e6e5a59b9151e6150bddd4abf17d045c04a71195ead3428"
+  }
+}
